@@ -14,7 +14,9 @@ Compare a projeção da torre, entrada e sombras no espaço público.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2310/actions).
 

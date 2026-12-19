@@ -14,7 +14,9 @@ Compara la huella de la torre, entrada y sombras en el espacio público.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2310/actions).
 
